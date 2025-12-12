@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Open Blogging Application.</title>
+        <meta name="description" title="Open Blogging Application"
+            content="An application where users
+            can drop by and post,
+            without the need to sign in or create an
+            account." />
+        <link rel="icon" href="./assets/logoIcon.png" />
+        <link rel="apple-touch-icon" href="./assets/logoIcon.png" />
+        <link rel="stylesheet" href="./styles/main.css" />
+        <link rel="stylesheet" href="./styles/project.css" />
+        <link rel="stylesheet" href="./styles/font.css" />
+        <link rel="stylesheet" href="./styles/components.css" />
+    </head>
+    <body>
+
+        <nav class="nav">
+            <a href="index.html">Home</a>
+        </nav>
+
+        <header tabindex="0">
+            <h1>Open Blogging Application.</h1>
+        </header>
+        <hr />
+
+        <section tabindex="1">
+            <div class="text">
+                <h2>Inspiration</h2>
+                <p>An application where users
+                    can drop by and post stories of their choice,
+                    without the need to sign in or create an
+                    account.
+                </div>
+            </section>
+
+            <section tabindex="2">
+                <div class="text">
+                    <h2>Breakdown</h2>
+                    <p>Using React, Aws-S3 and python Django, I developed a blog
+                        application where users can stop by to write a story of
+                        their choice with the option to include their real name
+                        or an alias name. For the image upload, I stored the
+                        thumbnails in an AWS S3 bucket which could then be
+                        accessible anytime through a unique ID assigned to the
+                        image on upload. I implemented a simple algorithm that
+                        returned the data specific to its category. </p>,
+                </div>
+                <div class="image">
+                    <img src="./assets/blog.gif"
+                        alt="Animated demonstration of the blog post creation process with AWS S3 integration">
+                </div>
+            </section>
+
+            <section tabindex="3">
+                <div class="text">
+                    <h2>Storing Images on AWS</h2>
+                    <p>
+                        The primary issues were configuring the AWS SDK
+                        correctly within the app, and handling the retrieval
+                        process efficiently.
+                    </p>
+                    <p>
+                        I used the AWS SDK to integrate
+                        image upload functionality directly from the
+                        app. Through presigned URLs, I managed
+                        created a secure and efficient way to handle uploads
+                        without exposing
+                        sensitive data
+                    </p>
+
+                </div>
+                <div class="image">
+                    <img src="./assets/blog.png"
+                        alt="Screenshot showing the AWS S3 bucket integration for secure image uploads">
+                </div>
+            </section>
+            <section tabindex="4">
+                <div class="text">
+                    <h2> SQLite as a Database</h2>
+                    <p>
+                        Using SQLite as a database solution
+                        presented challenges, particularly in
+                        ensuring data integrity and managing
+                        concurrent access as the user base grew.
+                        The issues were compounded by the
+                        limitations of SQLite in handling high
+                        transaction volumes and complex queries.
+                    </p>
+                </div>
+            </section>
+            <section tabindex="5">
+                <div class="text">
+                    <h2> Saving User Data with SQLite</h2>
+                    <p>I first
+                        optimized the database schema by
+                        normalizing the tables and indexing the
+                        frequently queried columns to enhance
+                        performance. Then, I implemented a
+                        robust data caching mechanism to reduce
+                        the number of read operations. For write
+                        operations, I introduced a queue system
+                        that serialized the database
+                        transactions, thereby avoiding conflicts
+                        and maintaining data integrity.</p>
+                </div>
+                <div class="image">
+                    <img src="./assets/blogSqlite.png"
+                        alt="Illustration of SQLite database schema optimization and data caching strategies">
+                </div>
+            </section>
+
+            <section tabindex="6">
+                <div class="text">
+                    <h2>Reflection</h2>
+                    <p>
+                        These challenges,
+                        served as valuable learning experiences.
+                        They pushed me to explore AWS services
+                        in-depth, to delve into the intricacies
+                        of database management, and to employ
+                        creative problem-solving techniques. The
+                        result was a blogging app that was not
+                        only functional but also robust,
+                        scalable, and capable of delivering a
+                        pleasant user experience. Through
+                        persistence and continuous learning, the
+                        obstacles were transformed into stepping
+                        stones that led to the successful
+                        deployment of the app.
+                    </p>
+                </div>
+
+            </section>
+            <hr />
+
+            <footer>
+                &copy; Michael Alegbeleye - [2025]
+            </footer>
+
+        </body>
+    </html>

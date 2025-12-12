@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Data Labelling Software</title>
+        <meta name="description" title="Data Labelling Software"
+            content="Over the summer of 2023 is tasked myself into creating a
+            Data-Labelling software." />
+        <link rel="icon" href="./assets/logoIcon.png" />
+        <link rel="apple-touch-icon" href="./assets/logoIcon.png" />
+        <link rel="stylesheet" href="./styles/main.css" />
+        <link rel="stylesheet" href="./styles/project.css" />
+        <link rel="stylesheet" href="./styles/font.css" />
+        <link rel="stylesheet" href="./styles/components.css" />
+    </head>
+    <body>
+        <nav class="nav">
+            <a href="index.html">Home</a>
+        </nav>
+
+        <header>
+            <h1>Data Labelling Software.</h1>
+        </header>
+        <hr />
+
+        <section tabindex="1">
+            <div class="text">
+                <h2>Inspiration</h2>
+                <p>Over the summer of 2023 is tasked myself into creating a
+                    Data-Labelling software that machine learning engineers
+                    could use to better train their models with more precise
+                    information. I was able to do so using <b>React</b> for
+                    the frontend and <b>python (Django)</b> for the backend.</p>
+            </div>
+        </section>
+
+        <section tabindex="2">
+            <div class="text">
+                <h2>Breakdown</h2>
+                <p>For the backend. The app takes advantage of the <b>pexels</b>
+                    API for retrieving
+                    hundreds of images specific to the user’s search on what
+                    they want to label. I ensured users' images and data are
+                    stored in
+                    <b>AWS S3</b> buckets associated with their unique ID,
+                    making them easily accessible.
+                    User sign-in details are managed and stored using Django’s
+                    built-in <b>SQLite</b>
+                    database. The application also features a simple file
+                    manager to help users navigate and locate files.</p>
+            </div>
+            <div class="image">
+                <img src="./assets/dls.gif"
+                    alt="Animated illustration of the data labeling process showing file manager integration with AWS S3">
+            </div>
+        </section>
+
+        <section tabindex="3">
+            <div class="text">
+                <h2>Implementing Rectangular Croppers in ReactJS</h2>
+                <p>One of the main features of the labeling tool was to
+                    allow users to create rectangular croppers to label images.
+                    The challenge was to ensure that the cropper was intuitive
+                    and responsive, providing pixel-perfect accuracy for the
+                    labeling process.</p>
+            </div>
+            <div class="image">
+                <img src="./assets/preview.png"
+                    alt="User interface showcasing the ReactJS rectangular cropper tool for precise image labeling">
+            </div>
+        </section>
+
+        <section tabindex="4">
+            <div class="text">
+                <h2>A File Manager for AWS S3</h2>
+                <p>Developing a file manager to handle the retrieval of labeled
+                    images from AWS S3 posed multiple challenges, primarily
+                    related to efficiently navigating and displaying a
+                    potentially large dataset of images and corresponding
+                    labels.</p>
+            </div>
+            <div class="image">
+                <img src="./assets/dlsImg3.png"
+                    alt="Screenshot of a file manager interface for navigating images stored in AWS S3">
+            </div>
+        </section>
+
+        <section tabindex="5">
+            <div class="text">
+                <h2>Ensuring Accurate and Secure Communication Between ReactJS
+                    and Django</h2>
+                <p>I made use of Django Rest Framework to create RESTful
+                    endpoints, ensuring they were well-documented and
+                    secure. Token-based authentication secures these endpoints
+                    and proper CORS handling allows the ReactJS
+                    frontend to communicate with the Django backend without
+                    security warnings.</p>
+            </div>
+            <div class="image">
+                <img src="./assets/dlsImg2.png"
+                    alt="Illustration of secure API interactions between the ReactJS frontend and the Django backend">
+            </div>
+        </section>
+
+        <section tabindex="6">
+            <div class="text">
+                <h2>Handling Large Datasets with SQLite</h2>
+                <p>
+                    SQLite is a great lightweight database, but it struggles
+                    with concurrency and large datasets, which is often the case
+                    in data labeling applications where many records are created
+                    and need to be queried efficiently.
+                </p>
+            </div>
+        </section>
+        <hr />
+        <footer>
+            &copy; Michael Alegbeleye - [2025]
+        </footer>
+
+    </body>
+</html>

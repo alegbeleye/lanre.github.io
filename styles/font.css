@@ -1,0 +1,132 @@
+/* Importing Athletics Fonts */
+@font-face {
+  font-family: "Athletics";
+  src: url("../assets/AthleticsSansFontFamily/Athletics-Black-Italic.otf")
+    format("opentype");
+  font-weight: 900;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: "Athletics";
+  src: url("../assets/AthleticsSansFontFamily/Athletics-Black.otf")
+    format("opentype");
+  font-weight: 900;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Athletics";
+  src: url("../assets/AthleticsSansFontFamily/Athletics-Bold-Italic.otf")
+    format("opentype");
+  font-weight: 700;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: "Athletics";
+  src: url("../assets/AthleticsSansFontFamily/Athletics-Bold.otf")
+    format("opentype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Athletics";
+  src: url("../assets/AthleticsSansFontFamily/Athletics-ExtraBold-Italic.otf")
+    format("opentype");
+  font-weight: 800;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: "Athletics";
+  src: url("../assets/AthleticsSansFontFamily/Athletics-ExtraBold.otf")
+    format("opentype");
+  font-weight: 800;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Athletics";
+  src: url("../assets/AthleticsSansFontFamily/Athletics-Light-Italic.otf")
+    format("opentype");
+  font-weight: 300;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: "Athletics";
+  src: url("../assets/AthleticsSansFontFamily/Athletics-Light.otf")
+    format("opentype");
+  font-weight: 300;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Athletics";
+  src: url("../assets/AthleticsSansFontFamily/Athletics-Medium Italic.otf")
+    format("opentype");
+  font-weight: 500;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: "Athletics";
+  src: url("../assets/AthleticsSansFontFamily/Athletics-Medium.otf")
+    format("opentype");
+  font-weight: 500;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Athletics";
+  src: url("../assets/AthleticsSansFontFamily/Athletics-Regular Italic.otf")
+    format("opentype");
+  font-weight: 400;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: "Athletics";
+  src: url("../assets/AthleticsSansFontFamily/Athletics-Regular.otf")
+    format("opentype");
+  font-weight: 400;
+  font-style: normal;
+}
+
+/* Importing BallPill Fonts */
+@font-face {
+  font-family: "BallPill";
+  src: url("../assets/BallPill/BallPill-bold.otf") format("opentype");
+  font-weight: bold;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "BallPill";
+  src: url("../assets/BallPill/BallPill-light.otf") format("opentype");
+  font-weight: 300;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "BallPill";
+  src: url("../assets/BallPill/BallPill-medium.otf") format("opentype");
+  font-weight: 500;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "BallPill";
+  src: url("../assets/BallPill/BallPill-regular.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "BallPill";
+  src: url("../assets/BallPill/BallPill-thin.otf") format("opentype");
+  font-weight: 100;
+  font-style: normal;
+}

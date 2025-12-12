@@ -1,0 +1,100 @@
+body {
+  font-family: "Athletics", sans-serif;
+  margin: 0;
+  background: rgb(223, 223, 223);
+  color: black;
+  line-height: 1.6;
+}
+
+body * {
+  box-sizing: border-box;
+}
+
+header {
+  max-width: 68.75rem;
+  margin: auto;
+  padding: 3.75rem 1.25rem 1.875rem;
+}
+
+header h1 {
+  font-size: 3rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: -0.0625rem;
+  color: #132dc1;
+  text-align: center;
+  margin-top: 5rem;
+  line-height: 2rem;
+}
+
+header p {
+  font-size: 1.2rem;
+  max-width: 43.75rem;
+}
+
+section {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  max-width: 68.75rem;
+  width: 95%;
+  margin: 3.75rem auto;
+  padding: 0 1.25rem;
+  gap: 2.5rem;
+  background: rgb(219, 219, 219);
+  padding: 1rem;
+  border-radius: 1rem;
+}
+
+section:nth-child(even) {
+  flex-direction: row-reverse;
+}
+
+.text {
+  flex: 1 1 25rem;
+}
+
+.text h2 {
+  font-size: 2rem;
+  font-weight: 500;
+  letter-spacing: -0.0625rem;
+  margin-bottom: 0.9rem;
+  line-height: 2.5rem;
+}
+
+.text p {
+  font-size: 1rem;
+}
+
+.image {
+  flex: 1 1 25rem;
+}
+
+.image img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 1rem;
+  box-shadow: 0.0625rem 0.0625rem 1.25rem 0.0625rem rgba(16, 16, 16, 0.264);
+}
+
+.image:hover {
+  border: 0.0625rem solid #132dc1;
+  border-radius: 1rem;
+  transition: padding 0.3s linear;
+}
+
+.image:hover,
+.image:focus {
+  padding: 0.5rem;
+}
+
+@media (max-width: 768px) {
+  header h1 {
+    font-size: 2rem;
+  }
+
+  .text h2 {
+    font-size: 1.5rem;
+  }
+}

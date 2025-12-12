@@ -1,0 +1,21 @@
+.nav {
+  background-color: #001bb7;
+  width: 100%;
+  position: fixed;
+  left: 0;
+  top: 0;
+  display: flex;
+  justify-content: center;
+  height: max-content;
+  align-items: center;
+  color: white;
+  font-family: "Athletics", sans-serif;
+  font-weight: 100;
+  font-size: medium;
+  z-index: 100;
+}
+.nav a {
+  text-decoration: none;
+  color: white;
+  margin: 0.5rem 0;
+}

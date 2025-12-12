@@ -1,0 +1,332 @@
+.card-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  height: 100vh;
+  margin-left: -2vw;
+  margin-right: -2vw;
+  position: sticky;
+  top: 0px;
+}
+
+.card-container .card {
+  width: 90%;
+  height: 85%;
+  min-height: max-content;
+  border-radius: 1rem;
+  overflow: hidden;
+  display: flex;
+  position: relative;
+  flex-direction: column;
+}
+
+.card-container .card h2 {
+  align-self: flex-end;
+}
+
+.card-right img {
+  width: 100%;
+  border-radius: 0.3rem;
+}
+
+.about-me {
+  position: relative;
+  width: 100%;
+  height: 100svh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.about-me > div {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 3rem;
+  cursor: default;
+}
+
+.about-me div h1 {
+  max-width: 80rem;
+  font-family: "Athletics", sans-serif;
+  text-align: center;
+  font-weight: 600;
+  letter-spacing: -5px;
+}
+
+.about-text {
+  color: #1d1d1d;
+}
+
+.mask {
+  position: absolute;
+  mask-image: url("../assets/cursor-mask.svg");
+  background: #132dc1;
+  filter: blur(3px);
+  color: #ffffff;
+  mask-repeat: no-repeat;
+  mask-size: 50px;
+  transition: mask-size 1s ease;
+}
+
+.mask.active {
+  mask-size: 400px;
+}
+
+.card {
+  background: #111111;
+}
+.recent {
+  background: rgb(255, 255, 255);
+}
+
+.card-container h2 {
+  font-size: 7.813vw;
+  font-family: "BallPill", sans-serif;
+  margin: 2vw;
+  color: white;
+}
+
+/* CARD CONTENT  */
+
+.card-content {
+  color: white;
+  display: flex;
+  flex-direction: row;
+  gap: 1rem;
+  align-items: start;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+.card-content p {
+  font-size: 1.4rem;
+}
+
+.card-right {
+  font-family: "Athletics", sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card-right a {
+  position: relative;
+  background: none;
+  border: none;
+  border-radius: 0.3rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.card-right span {
+  color: white;
+  border-radius: 100px;
+  padding: 0.5rem 1rem;
+  position: absolute;
+  background: #001bb7;
+  opacity: 0;
+  transition: opacity 0.2s linear;
+}
+
+.card-right a:hover,
+.card-right a:focus {
+  border: 1px solid #292929;
+  padding: 1rem;
+  transition: padding 0.2s linear;
+
+  span {
+    opacity: 1;
+  }
+}
+.card-right h4 {
+  margin: 0;
+}
+
+.card-content h3 {
+  font-size: 3.5rem;
+  font-weight: 400;
+  letter-spacing: -0.2vw;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.card-left {
+  font-size: 1rem;
+  font-weight: lighter;
+}
+
+.card-content .card-left {
+  margin: 2rem;
+  font-family: "Athletics", sans-serif;
+}
+
+.card-content > div {
+  width: 47%;
+  display: flex;
+  flex-wrap: 1;
+  flex-direction: column;
+}
+
+/* COVER PAGE STYLES */
+
+.cover-page {
+  background-image: url("../assets/cover.svg");
+  background-size: cover;
+  border-radius: inherit;
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  background-color: #001bb7;
+  animation: 3.5s background-change;
+}
+
+.name-wrapper {
+  display: flex;
+  row-gap: 0;
+  margin-left: 1rem;
+  margin-bottom: 1rem;
+  align-self: flex-start;
+  flex-direction: column;
+}
+
+.name {
+  color: white;
+  margin: 0 0 0 0;
+  font-size: 15vw;
+  min-width: 36vw;
+  font-weight: 100;
+  letter-spacing: -1.2vw;
+  font-family: "Athletics", sans-serif;
+  overflow: hidden; /* this makes sure that the text is not written until it is animated*/
+  white-space: nowrap; /* Keeps the content on a single line */
+  animation: typing 1s steps(100, end), blink-caret 0.1s step-end infinite;
+}
+
+.cover-subtext {
+  justify-self: right;
+  align-self: flex-start;
+  flex-direction: row-reverse;
+  margin: 2vw;
+  display: flex;
+  align-items: center;
+  column-gap: 1rem;
+  color: white;
+}
+
+.cover-subtext h3 {
+  font-size: 1.563vw;
+  font-family: "Athletics", sans-serif;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 1.5vw;
+  margin-right: 0;
+}
+
+.cover-subtext h2 {
+  font-size: 3.906vw;
+  font-family: "BallPill", sans-serif;
+  font-style: normal;
+  font-weight: 500;
+  margin-left: 0;
+}
+
+.cover-page-main {
+  height: 100%;
+  display: flex;
+  justify-content: space-between;
+}
+
+/* CONTACT STYLES */
+
+.contact {
+  max-width: 50rem;
+  margin: 6.25rem auto;
+  padding: 0 1.25rem;
+  font-family: "Athletics", sans-serif;
+  color: black;
+  text-align: center;
+}
+
+.contact h2 {
+  font-size: 3rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  font-family: "Athletics", sans-serif;
+  margin-bottom: 10px;
+  letter-spacing: -1px;
+}
+
+.contact p {
+  font-size: 1.2rem;
+  margin-bottom: 40px;
+}
+
+.contact ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.contact li {
+  margin-bottom: 15px;
+  font-size: 1.1rem;
+}
+
+.contact a {
+  color: black;
+  text-decoration: none;
+  border-bottom: 1px solid black;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.contact a:hover {
+  color: gray;
+  border-color: gray;
+}
+
+@media only screen and (max-width: 1050px) {
+  .card-content {
+    margin: 0;
+    gap: 0;
+    flex-wrap: wrap-reverse;
+  }
+}
+
+@media only screen and (max-width: 768px) {
+  /* for mobile */
+  .card-content > div {
+    width: 100%;
+    gap: 0;
+  }
+
+  .card-content {
+    margin: 0;
+    gap: 0;
+    flex-wrap: wrap-reverse;
+  }
+
+  h4 {
+    margin: 0;
+  }
+
+  .card-content h3 {
+    font-size: 2rem;
+    margin: 0;
+  }
+
+  .about-me div h1 {
+    font-size: 2rem;
+    letter-spacing: -2px;
+  }
+
+  .card-content p {
+    font-size: 1rem;
+  }
+}
