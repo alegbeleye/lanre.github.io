@@ -1,15 +1,35 @@
+:root {
+  --nav-height: 3rem;
+  --stack-gap: 1.25rem; /* breathing room between fixed nav and stuck card */
+  --stack-offset: calc(var(--nav-height) + var(--stack-gap));
+  --stack-step: 24px; /* peek step between stacked cards */
+}
+
+@media (max-width: 768px) {
+  :root {
+    --nav-height: 2.75rem;
+    --stack-gap: 0.85rem;
+    --stack-step: 14px;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: var(--stack-offset);
+}
+
 body {
   background: rgb(223, 223, 223);
   overflow-x: hidden;
-  scroll-behavior: smooth;
+  margin: 0;
 }
+
 body * {
   box-sizing: border-box;
-  scroll-behavior: smooth;
 }
 
 .home-main {
-  margin-top: 20svh;
+  margin-top: 4svh;
   display: flex;
   padding-bottom: 10rem;
   flex-direction: column;
@@ -24,12 +44,21 @@ footer {
   justify-self: center;
   font-family: "Athletics", sans-serif;
   color: #969696;
-  height: 15rem;
+  height: 6rem;
+  align-items: center;
   font-weight: 100;
   padding: 1rem;
   border: none;
 }
 
 hr {
-  border: 0.5px solid #c5c5c5;
+  border: 0;
+  border-top: 1px solid #c5c5c5;
+  margin: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
 }

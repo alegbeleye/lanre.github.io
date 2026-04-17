@@ -5,17 +5,285 @@
   left: 0;
   top: 0;
   display: flex;
-  justify-content: center;
-  height: max-content;
+  justify-content: space-between;
   align-items: center;
+  gap: 1rem;
+  padding: 0.5rem 1.25rem;
   color: white;
   font-family: "Athletics", sans-serif;
-  font-weight: 100;
-  font-size: medium;
+  font-weight: 400;
+  font-size: 0.95rem;
   z-index: 100;
 }
+
 .nav a {
   text-decoration: none;
   color: white;
-  margin: 0.5rem 0;
+}
+
+.nav-brand {
+  font-weight: 500;
+  letter-spacing: -0.02em;
+}
+
+.nav-links {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 1.25rem;
+  align-items: center;
+}
+
+.nav-links a {
+  opacity: 0.85;
+  transition: opacity 0.2s ease;
+}
+
+.nav-links a:hover {
+  opacity: 1;
+}
+
+.nav-cta {
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  border-radius: 999px;
+  padding: 0.25rem 0.85rem;
+  transition:
+    background 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.nav-cta:hover {
+  background: rgba(255, 255, 255, 0.12);
+  border-color: rgba(255, 255, 255, 0.9);
+}
+
+/* Focus-visible rings for keyboard users */
+.nav a:focus-visible,
+.card-cta:focus-visible,
+.card-thumb-link:focus-visible,
+.contact a:focus-visible,
+.scroll-indicator:focus-visible {
+  outline: 2px solid #ffcc00;
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+/* Scroll indicator */
+.scroll-indicator {
+  position: absolute;
+  bottom: 2rem;
+  left: 50%;
+  transform: translateX(-50%);
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.25rem;
+  color: #1d1d1d;
+  text-decoration: none;
+  font-family: "Athletics", sans-serif;
+  font-size: 0.8rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  opacity: 0.7;
+  animation: scroll-bounce 2s ease-in-out infinite;
+}
+
+.scroll-indicator:hover {
+  opacity: 1;
+}
+
+.scroll-indicator svg {
+  display: block;
+}
+
+@keyframes scroll-bounce {
+  0%,
+  100% {
+    transform: translate(-50%, 0);
+  }
+  50% {
+    transform: translate(-50%, 6px);
+  }
+}
+
+@media (max-width: 560px) {
+  .nav {
+    padding: 0.5rem 0.9rem;
+    font-size: 0.85rem;
+  }
+  .nav-links {
+    gap: 0.9rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .scroll-indicator {
+    animation: none;
+  }
+}
+
+/* WORK HEADER */
+
+.work-header {
+  max-width: 72rem;
+  margin: 4rem auto 2rem;
+  padding: 0 1.5rem;
+  font-family: "Athletics", sans-serif;
+  color: #1d1d1d;
+  text-align: left;
+}
+
+.work-eyebrow {
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  color: #001bb7;
+  margin: 0 0 0.75rem;
+  font-weight: 500;
+}
+
+/* EXPERIENCE TIMELINE */
+
+.experience {
+  max-width: 72rem;
+  margin: 4rem auto 5rem;
+  padding: 0 1.5rem;
+  font-family: "Athletics", sans-serif;
+  color: #1d1d1d;
+}
+
+.experience-eyebrow {
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  color: #001bb7;
+  margin: 0 0 0.75rem;
+  font-weight: 500;
+}
+
+.experience h2 {
+  font-size: clamp(2rem, 4.5vw, 3rem);
+  letter-spacing: -0.025em;
+  font-weight: 600;
+  margin: 0 0 2.5rem;
+}
+
+.timeline {
+  list-style: none;
+  position: relative;
+  margin: 0;
+  padding: 0 0 0 2rem;
+  border-left: 1px solid #bdbdbd;
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+}
+
+.timeline-item {
+  position: relative;
+}
+
+.timeline-item::before {
+  content: "";
+  position: absolute;
+  left: -2.4rem;
+  top: 0.5rem;
+  width: 0.75rem;
+  height: 0.75rem;
+  background: #001bb7;
+  border-radius: 50%;
+  box-shadow: 0 0 0 4px #dfdfdf;
+}
+
+.timeline-head {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 0.75rem;
+  align-items: baseline;
+}
+
+.timeline-role {
+  font-weight: 600;
+  font-size: 1.1rem;
+  letter-spacing: -0.01em;
+  color: #1d1d1d;
+}
+
+.timeline-sep {
+  color: #888;
+}
+
+.timeline-company {
+  color: #001bb7;
+  font-weight: 500;
+  font-size: 1.05rem;
+}
+
+.timeline-date {
+  margin-left: auto;
+  color: #555;
+  font-size: 0.9rem;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
+
+.timeline-item ul {
+  list-style: none;
+  padding: 0.6rem 0 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  color: #2b2b2b;
+}
+
+.timeline-item ul li {
+  position: relative;
+  padding-left: 1rem;
+  line-height: 1.5;
+  font-size: 0.98rem;
+}
+
+.timeline-item ul li::before {
+  content: "•";
+  position: absolute;
+  left: 0;
+  color: #888;
+}
+
+@media (max-width: 640px) {
+  .experience {
+    margin: 2.5rem auto 3rem;
+  }
+
+  .timeline {
+    padding-left: 1.25rem;
+    gap: 2rem;
+  }
+
+  .timeline-item::before {
+    left: -1.65rem;
+    width: 0.6rem;
+    height: 0.6rem;
+  }
+
+  .timeline-date {
+    margin-left: 0;
+    width: 100%;
+    font-size: 0.85rem;
+    color: #666;
+  }
+
+  .timeline-role {
+    font-size: 1rem;
+  }
+
+  .timeline-company {
+    font-size: 0.95rem;
+  }
+
+  .timeline-item ul li {
+    font-size: 0.95rem;
+  }
 }
