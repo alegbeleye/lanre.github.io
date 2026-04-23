@@ -1,6 +1,6 @@
 :root {
   --nav-height: 3rem;
-  --stack-gap: 1.25rem; /* breathing room between fixed nav and stuck card */
+  --stack-gap: 0.5rem; /* breathing room between fixed nav and stuck card */
   --stack-offset: calc(var(--nav-height) + var(--stack-gap));
   --stack-step: 24px; /* peek step between stacked cards */
 }
@@ -8,7 +8,7 @@
 @media (max-width: 768px) {
   :root {
     --nav-height: 2.75rem;
-    --stack-gap: 0.85rem;
+    --stack-gap: 0.4rem;
     --stack-step: 14px;
   }
 }
